@@ -1,19 +1,19 @@
 {
-  "last_updated": "28 November 2026, 06:18",
-  "last_updated_iso": "2026-11-28T06:18:52.593077",
+  "last_updated": "29 November 2026, 06:18",
+  "last_updated_iso": "2026-11-29T06:18:24.856405",
   "run_type": "scheduled",
   "cycle_info": {
     "current_index": 396,
     "total_tickers": 396,
     "cycle_progress_pct": 100.0,
     "days_per_full_cycle": 1,
-    "last_run_date": "2026-11-28"
+    "last_run_date": "2026-11-29"
   },
   "summary": {
     "analyzed": 396,
-    "buy": 5,
-    "sell": 74,
-    "oversold": 1
+    "buy": 6,
+    "sell": 65,
+    "oversold": 6
   },
   "buy": [
     {
@@ -97,6 +97,33 @@
       },
       "veto_reasons": [],
       "price_change_pct": -0.26
+    },
+    {
+      "ticker": "EXPN.LON",
+      "exchange": "LSE",
+      "group": "VALUE",
+      "company_name": "Experian",
+      "signal_direction": "BUY",
+      "signal_type": "SWING",
+      "confidence_score": 75,
+      "entry_price": 3089.0,
+      "stop_loss": 2914.3308,
+      "target_price": 3438.3383,
+      "risk_reward": 2.0,
+      "rsi": 55.13245033112583,
+      "atr_pct": 2.827276700807589,
+      "notes": [
+        "OBV yükseliş"
+      ],
+      "score_breakdown": {
+        "RSI optimal bant": 20,
+        "MACD pozitif": 20,
+        "EMA20>EMA50": 15,
+        "EMA50>EMA200": 10,
+        "Haber nötr": 10
+      },
+      "veto_reasons": [],
+      "price_change_pct": 1.55
     },
     {
       "ticker": "CMG",
@@ -196,175 +223,238 @@
       "price_change_pct": 0.04
     },
     {
-      "ticker": "PRU.LON",
-      "exchange": "LSE",
-      "group": "DEFENSIVE",
-      "company_name": "Prudential",
+      "ticker": "EGPRO.IST",
+      "exchange": "BIST",
+      "group": "BIST",
+      "company_name": "Ege Profil",
       "signal_direction": "SELL",
       "signal_type": "SELL",
       "confidence_score": 65,
-      "entry_price": null,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward": null,
-      "rsi": null,
-      "atr_pct": null,
+      "entry_price": 31.98,
+      "stop_loss": 33.4614,
+      "target_price": 29.0171,
+      "risk_reward": 2.0,
+      "rsi": 54.673718136645185,
+      "atr_pct": 4.632360377621976,
       "notes": [
-        "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
+        "[BIST] Sat: MACD negatif, EMA20<EMA50"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": null
+      "price_change_pct": 2.76
     },
     {
-      "ticker": "STJ.LON",
-      "exchange": "LSE",
-      "group": "DEFENSIVE",
-      "company_name": "St. James's Place",
+      "ticker": "CCOLA.IST",
+      "exchange": "BIST",
+      "group": "BIST",
+      "company_name": "Coca-Cola İçecek",
       "signal_direction": "SELL",
       "signal_type": "SELL",
       "confidence_score": 65,
-      "entry_price": null,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward": null,
-      "rsi": null,
-      "atr_pct": null,
+      "entry_price": 76.6,
+      "stop_loss": 79.2214,
+      "target_price": 71.3571,
+      "risk_reward": 2.0,
+      "rsi": 53.76044366974521,
+      "atr_pct": 3.4222310060335817,
       "notes": [
-        "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
+        "[BIST] Sat: MACD negatif, EMA20<EMA50"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": null
+      "price_change_pct": 1.46
     },
     {
-      "ticker": "VOD.LON",
-      "exchange": "LSE",
-      "group": "DEFENSIVE",
-      "company_name": "Vodafone",
+      "ticker": "OTKAR.IST",
+      "exchange": "BIST",
+      "group": "BIST",
+      "company_name": "Otokar",
       "signal_direction": "SELL",
       "signal_type": "SELL",
       "confidence_score": 65,
-      "entry_price": null,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward": null,
-      "rsi": null,
-      "atr_pct": null,
+      "entry_price": 304.0,
+      "stop_loss": 317.2679,
+      "target_price": 277.4643,
+      "risk_reward": 2.0,
+      "rsi": 48.78706199460917,
+      "atr_pct": 4.364426691729323,
       "notes": [
-        "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
+        "[BIST] Sat: MACD negatif, EMA20<EMA50"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": null
+      "price_change_pct": 0.83
     },
     {
-      "ticker": "CNA.LON",
-      "exchange": "LSE",
-      "group": "DEFENSIVE",
-      "company_name": "Centrica",
+      "ticker": "TUPRS.IST",
+      "exchange": "BIST",
+      "group": "BIST",
+      "company_name": "Tüpraş",
       "signal_direction": "SELL",
       "signal_type": "SELL",
       "confidence_score": 65,
-      "entry_price": null,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward": null,
-      "rsi": null,
-      "atr_pct": null,
+      "entry_price": 330.0,
+      "stop_loss": 341.9643,
+      "target_price": 306.0714,
+      "risk_reward": 2.0,
+      "rsi": 48.68035190615836,
+      "atr_pct": 3.6255411255411256,
       "notes": [
-        "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
+        "[BIST] Sat: MACD negatif, EMA20<EMA50"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": null
+      "price_change_pct": 2.09
     },
     {
-      "ticker": "ORIT.LON",
-      "exchange": "LSE",
-      "group": "DEFENSIVE",
-      "company_name": "Octopus Renewables",
+      "ticker": "EGEEN.IST",
+      "exchange": "BIST",
+      "group": "BIST",
+      "company_name": "Ege Endüstri",
       "signal_direction": "SELL",
       "signal_type": "SELL",
       "confidence_score": 65,
-      "entry_price": null,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward": null,
-      "rsi": null,
-      "atr_pct": null,
+      "entry_price": 4380.0,
+      "stop_loss": 4620.5357,
+      "target_price": 3898.9286,
+      "risk_reward": 2.0,
+      "rsi": 47.8125,
+      "atr_pct": 5.491682974559687,
       "notes": [
-        "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
+        "[BIST] Sat: MACD negatif, EMA20<EMA50"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": null
+      "price_change_pct": 2.94
     },
     {
-      "ticker": "DOCS.LON",
-      "exchange": "LSE",
-      "group": "DEFENSIVE",
-      "company_name": "",
+      "ticker": "VESBE.IST",
+      "exchange": "BIST",
+      "group": "BIST",
+      "company_name": "Vestel Beyaz Eşya",
       "signal_direction": "SELL",
       "signal_type": "SELL",
       "confidence_score": 65,
-      "entry_price": null,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward": null,
-      "rsi": null,
-      "atr_pct": null,
+      "entry_price": 3.34,
+      "stop_loss": 3.5886,
+      "target_price": 2.8429,
+      "risk_reward": 2.0,
+      "rsi": 47.398839549259336,
+      "atr_pct": 7.442258572501863,
       "notes": [
-        "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
+        "[BIST] Sat: MACD negatif, EMA20<EMA50"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": null
+      "price_change_pct": 0.91
     },
+    {
+      "ticker": "ASELS.IST",
+      "exchange": "BIST",
+      "group": "BIST",
+      "company_name": "Aselsan",
+      "signal_direction": "SELL",
+      "signal_type": "SELL",
+      "confidence_score": 65,
+      "entry_price": 332.0,
+      "stop_loss": 345.0235,
+      "target_price": 305.9529,
+      "risk_reward": 2.0,
+      "rsi": 46.6097689567176,
+      "atr_pct": 3.9227523697976032,
+      "notes": [
+        "[BIST] Sat: MACD negatif, EMA20<EMA50"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": 5.4
+    },
+    {
+      "ticker": "TCELL.IST",
+      "exchange": "BIST",
+      "group": "BIST",
+      "company_name": "Turkcell",
+      "signal_direction": "SELL",
+      "signal_type": "SELL",
+      "confidence_score": 65,
+      "entry_price": 89.4,
+      "stop_loss": 92.5429,
+      "target_price": 83.1143,
+      "risk_reward": 2.0,
+      "rsi": 44.421493205109044,
+      "atr_pct": 3.5155025380781213,
+      "notes": [
+        "[BIST] Sat: MACD negatif, EMA20<EMA50"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": 3.29
+    }
+  ],
+  "oversold": [
     {
       "ticker": "AKBNK.IST",
       "exchange": "BIST",
       "group": "BIST",
       "company_name": "Akbank",
-      "signal_direction": "SELL",
-      "signal_type": "SELL",
-      "confidence_score": 65,
-      "entry_price": null,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward": null,
-      "rsi": null,
-      "atr_pct": null,
+      "signal_direction": "OVERSOLD",
+      "signal_type": "OVERSOLD",
+      "confidence_score": 70,
+      "entry_price": 59.95,
+      "stop_loss": 57.9893,
+      "target_price": 62.9475,
+      "risk_reward": 1.5,
+      "rsi": 1.32744722129668,
+      "atr_pct": 3.270582677660376,
       "notes": [
-        "[BIST] Sat: MACD negatif, EMA20<EMA50"
+        "RSI: 1.3 — Bollinger alt bandına yakın (BIST)"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": null
+      "price_change_pct": -1.15
     },
     {
-      "ticker": "EREGL.IST",
+      "ticker": "ISGYO.IST",
       "exchange": "BIST",
       "group": "BIST",
-      "company_name": "Ereğli Demir Çelik",
-      "signal_direction": "SELL",
-      "signal_type": "SELL",
-      "confidence_score": 65,
-      "entry_price": null,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward": null,
-      "rsi": null,
-      "atr_pct": null,
+      "company_name": "İş GYO",
+      "signal_direction": "OVERSOLD",
+      "signal_type": "OVERSOLD",
+      "confidence_score": 70,
+      "entry_price": 17.18,
+      "stop_loss": 16.695,
+      "target_price": 18.039,
+      "risk_reward": 1.5,
+      "rsi": 10.544204447108669,
+      "atr_pct": 2.823049595694753,
       "notes": [
-        "[BIST] Sat: MACD negatif, EMA20<EMA50"
+        "RSI: 10.5 — Bollinger alt bandına yakın (BIST)"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": null
-    }
-  ],
-  "oversold": [
+      "price_change_pct": -2.5
+    },
+    {
+      "ticker": "YKBNK.IST",
+      "exchange": "BIST",
+      "group": "BIST",
+      "company_name": "Yapı Kredi",
+      "signal_direction": "OVERSOLD",
+      "signal_type": "OVERSOLD",
+      "confidence_score": 70,
+      "entry_price": 32.92,
+      "stop_loss": 31.8186,
+      "target_price": 34.566,
+      "risk_reward": 1.5,
+      "rsi": 11.609465484277962,
+      "atr_pct": 3.345774333594996,
+      "notes": [
+        "RSI: 11.6 — Bollinger alt bandına yakın (BIST)"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": -1.79
+    },
     {
       "ticker": "BLNK",
       "exchange": "NASDAQ",
@@ -385,6 +475,48 @@
       "score_breakdown": {},
       "veto_reasons": [],
       "price_change_pct": -18.8
+    },
+    {
+      "ticker": "MAVI.IST",
+      "exchange": "BIST",
+      "group": "BIST",
+      "company_name": "",
+      "signal_direction": "OVERSOLD",
+      "signal_type": "OVERSOLD",
+      "confidence_score": 70,
+      "entry_price": 31.7,
+      "stop_loss": 30.6357,
+      "target_price": 33.285,
+      "risk_reward": 1.5,
+      "rsi": 23.1168897438654,
+      "atr_pct": 3.3573680171078597,
+      "notes": [
+        "RSI: 23.1 — Bollinger alt bandına yakın (BIST)"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": 0.32
+    },
+    {
+      "ticker": "VAKBN.IST",
+      "exchange": "BIST",
+      "group": "BIST",
+      "company_name": "Vakıfbank",
+      "signal_direction": "OVERSOLD",
+      "signal_type": "OVERSOLD",
+      "confidence_score": 70,
+      "entry_price": 30.3,
+      "stop_loss": 29.1329,
+      "target_price": 31.815,
+      "risk_reward": 1.5,
+      "rsi": 28.157903322550126,
+      "atr_pct": 3.8519576564636075,
+      "notes": [
+        "RSI: 28.2 — Bollinger alt bandına yakın (BIST)"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": -4.05
     }
   ]
 }
