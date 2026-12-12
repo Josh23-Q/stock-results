@@ -1,94 +1,63 @@
 {
-  "last_updated": "11 December 2026, 06:18",
-  "last_updated_iso": "2026-12-11T06:18:35.281365",
+  "last_updated": "12 December 2026, 06:18",
+  "last_updated_iso": "2026-12-12T06:18:47.250928",
   "run_type": "scheduled",
   "cycle_info": {
     "current_index": 396,
     "total_tickers": 396,
     "cycle_progress_pct": 100.0,
     "days_per_full_cycle": 1,
-    "last_run_date": "2026-12-11"
+    "last_run_date": "2026-12-12"
   },
   "summary": {
     "analyzed": 396,
     "buy": 6,
-    "sell": 49,
-    "oversold": 12
+    "sell": 43,
+    "oversold": 8
   },
   "buy": [
     {
-      "ticker": "PFE",
+      "ticker": "VLO",
       "exchange": "NYSE",
       "group": "VALUE",
-      "company_name": "Pfizer",
+      "company_name": "Valero Energy",
       "signal_direction": "BUY",
-      "signal_type": "SWING",
-      "confidence_score": 85,
-      "entry_price": 28.05,
-      "stop_loss": 27.0369,
-      "target_price": 30.5757,
-      "risk_reward": 2.49,
-      "rsi": 56.7999707031548,
-      "atr_pct": 2.2510833225685754,
-      "notes": [
-        "Insider net alış"
-      ],
-      "score_breakdown": {
-        "RSI optimal bant": 20,
-        "MACD pozitif": 20,
-        "EMA20>EMA50": 15,
-        "EMA50>EMA200": 10,
-        "Desteğe yakın": 10,
-        "Haber nötr": 10
-      },
-      "veto_reasons": [],
-      "price_change_pct": -1.13
-    },
-    {
-      "ticker": "CMG",
-      "exchange": "NASDAQ",
-      "group": "GROWTH",
-      "company_name": "Chipotle",
-      "signal_direction": "BUY",
-      "signal_type": "SWING",
+      "signal_type": "POSITION",
       "confidence_score": 75,
-      "entry_price": 39.4,
-      "stop_loss": 36.9871,
-      "target_price": 44.2257,
-      "risk_reward": 2.0,
-      "rsi": 66.45436112540835,
-      "atr_pct": 3.0620005295209007,
-      "notes": [
-        "Insider net alış",
-        "Güçlü büyüme trendi (EMA20>50>200)"
-      ],
+      "entry_price": 332.46,
+      "stop_loss": 310.8699,
+      "target_price": 425.7969,
+      "risk_reward": 4.32,
+      "rsi": 49.64587380300443,
+      "atr_pct": 3.5093291754985554,
+      "notes": [],
       "score_breakdown": {
         "RSI optimal bant": 20,
         "MACD pozitif": 20,
-        "EMA20>EMA50": 15,
+        "Hacim >1.5x": 15,
         "EMA50>EMA200": 10,
         "Haber nötr": 10
       },
       "veto_reasons": [],
-      "price_change_pct": -3.43
+      "price_change_pct": -3.65
     },
     {
-      "ticker": "VRSK",
+      "ticker": "NET",
       "exchange": "NASDAQ",
       "group": "GROWTH",
-      "company_name": "Verisk",
+      "company_name": "Cloudflare",
       "signal_direction": "BUY",
       "signal_type": "SWING",
       "confidence_score": 70,
-      "entry_price": 211.29,
-      "stop_loss": 197.6957,
-      "target_price": 238.4786,
-      "risk_reward": 2.0,
-      "rsi": 62.52616783618882,
-      "atr_pct": 3.2169719650550475,
+      "entry_price": 309.43,
+      "stop_loss": 263.0826,
+      "target_price": 415.6332,
+      "risk_reward": 2.29,
+      "rsi": 57.43753301416729,
+      "atr_pct": 8.58054829776239,
       "notes": [
         "Güçlü büyüme trendi (EMA20>50>200)",
-        "OBV yükseliş"
+        "Hacim 4.0x"
       ],
       "score_breakdown": {
         "RSI optimal bant": 20,
@@ -100,89 +69,121 @@
         "Insider satış": -20
       },
       "veto_reasons": [],
-      "price_change_pct": 1.31
+      "price_change_pct": -6.48
     },
     {
-      "ticker": "XOM",
-      "exchange": "NYSE",
-      "group": "VALUE",
-      "company_name": "ExxonMobil",
+      "ticker": "VRSK",
+      "exchange": "NASDAQ",
+      "group": "GROWTH",
+      "company_name": "Verisk",
       "signal_direction": "BUY",
-      "signal_type": "POSITION",
+      "signal_type": "SWING",
       "confidence_score": 70,
-      "entry_price": 161.01,
-      "stop_loss": 155.1714,
-      "target_price": 184.3643,
-      "risk_reward": 4.0,
-      "rsi": 56.17576196348592,
-      "atr_pct": 1.8131088472914356,
+      "entry_price": 211.05,
+      "stop_loss": 197.7757,
+      "target_price": 237.5986,
+      "risk_reward": 2.0,
+      "rsi": 60.75373952422271,
+      "atr_pct": 3.1448189768083243,
       "notes": [
-        "OBV yükseliş"
+        "Güçlü büyüme trendi (EMA20>50>200)",
+        "Hacim 2.2x"
       ],
       "score_breakdown": {
         "RSI optimal bant": 20,
         "MACD pozitif": 20,
+        "Hacim >1.5x": 15,
+        "EMA20>EMA50": 15,
+        "EMA50>EMA200": 10,
+        "Haber nötr": 10,
+        "Insider satış": -20
+      },
+      "veto_reasons": [],
+      "price_change_pct": -0.11
+    },
+    {
+      "ticker": "LLY",
+      "exchange": "NYSE",
+      "group": "VALUE",
+      "company_name": "Eli Lilly",
+      "signal_direction": "BUY",
+      "signal_type": "SWING",
+      "confidence_score": 65,
+      "entry_price": 1374.86,
+      "stop_loss": 1328.0454,
+      "target_price": 1526.3771,
+      "risk_reward": 3.24,
+      "rsi": 55.55955548599155,
+      "atr_pct": 2.755137999733663,
+      "notes": [
+        "Insider net alış",
+        "OBV yükseliş"
+      ],
+      "score_breakdown": {
+        "RSI optimal bant": 20,
+        "EMA20>EMA50": 15,
         "EMA50>EMA200": 10,
         "Desteğe yakın": 10,
         "Haber nötr": 10
       },
       "veto_reasons": [],
-      "price_change_pct": -1.41
+      "price_change_pct": 0.36
     },
     {
-      "ticker": "PPL",
+      "ticker": "PFE",
       "exchange": "NYSE",
-      "group": "DEFENSIVE",
-      "company_name": "PPL Corp",
+      "group": "VALUE",
+      "company_name": "Pfizer",
       "signal_direction": "BUY",
-      "signal_type": "POSITION",
-      "confidence_score": 70,
-      "entry_price": 33.72,
-      "stop_loss": 33.363,
-      "target_price": 38.1047,
-      "risk_reward": 12.28,
-      "rsi": 40.20848317421512,
-      "atr_pct": 1.6253904889920054,
+      "signal_type": "SWING",
+      "confidence_score": 65,
+      "entry_price": 27.82,
+      "stop_loss": 27.0369,
+      "target_price": 30.2457,
+      "risk_reward": 3.1,
+      "rsi": 55.468748059745685,
+      "atr_pct": 2.1798304608575116,
       "notes": [
-        "Insider net alış",
-        "Savunma hissesi destek bölgesinde",
-        "Alt Bollinger bandına yakın"
+        "Insider net alış"
       ],
       "score_breakdown": {
         "RSI optimal bant": 20,
-        "Hacim >1.5x": 15,
         "EMA20>EMA50": 15,
+        "EMA50>EMA200": 10,
         "Desteğe yakın": 10,
         "Haber nötr": 10
       },
       "veto_reasons": [],
-      "price_change_pct": -2.13
+      "price_change_pct": -0.82
     },
     {
-      "ticker": "TRIP",
-      "exchange": "NASDAQ",
-      "group": "GROWTH",
-      "company_name": "TripAdvisor",
+      "ticker": "MPC",
+      "exchange": "NYSE",
+      "group": "VALUE",
+      "company_name": "Marathon Petroleum",
       "signal_direction": "BUY",
       "signal_type": "SWING",
       "confidence_score": 65,
-      "entry_price": 7.4,
-      "stop_loss": 6.7518,
-      "target_price": 9.0,
-      "risk_reward": 2.47,
-      "rsi": 55.12821113700206,
-      "atr_pct": 5.405404783422268,
+      "entry_price": 347.71,
+      "stop_loss": 334.6002,
+      "target_price": 400.25,
+      "risk_reward": 4.01,
+      "rsi": 39.764601599062026,
+      "atr_pct": 3.777575539555627,
       "notes": [
-        "52H yüksüğünden %53 aşağıda"
+        "Hacim 4.1x"
       ],
       "score_breakdown": {
         "RSI optimal bant": 20,
         "MACD pozitif": 20,
         "Hacim >1.5x": 15,
-        "Haber nötr": 10
+        "EMA50>EMA200": 10,
+        "Desteğe yakın": 10,
+        "Haber nötr": 10,
+        "Insider satış": -20
       },
       "veto_reasons": [],
-      "price_change_pct": -3.52
+      "price_change_pct": -2.94
     }
   ],
   "sell": [
@@ -399,193 +400,46 @@
   ],
   "oversold": [
     {
-      "ticker": "ROST",
-      "exchange": "NASDAQ",
+      "ticker": "FICO",
+      "exchange": "NYSE",
       "group": "GROWTH",
-      "company_name": "Ross Stores",
+      "company_name": "",
       "signal_direction": "OVERSOLD",
       "signal_type": "OVERSOLD",
       "confidence_score": 70,
-      "entry_price": 189.96,
-      "stop_loss": 183.1811,
-      "target_price": 199.458,
+      "entry_price": 611.59,
+      "stop_loss": 583.8372,
+      "target_price": 642.1695,
       "risk_reward": 1.5,
-      "rsi": 24.344047839535747,
-      "atr_pct": 3.568605080998519,
+      "rsi": 23.87569518495988,
+      "atr_pct": 4.537820166243533,
       "notes": [
-        "RSI: 24.3 — Bollinger alt bandına yakın (GROWTH)"
+        "RSI: 23.9 — Bollinger alt bandına yakın (GROWTH)"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": -2.58
+      "price_change_pct": -2.01
     },
     {
-      "ticker": "COF",
+      "ticker": "FE",
       "exchange": "NYSE",
-      "group": "VALUE",
-      "company_name": "Capital One",
+      "group": "DEFENSIVE",
+      "company_name": "FirstEnergy",
       "signal_direction": "OVERSOLD",
       "signal_type": "OVERSOLD",
       "confidence_score": 70,
-      "entry_price": 170.0,
-      "stop_loss": 164.9964,
-      "target_price": 178.5,
+      "entry_price": 44.64,
+      "stop_loss": 43.955,
+      "target_price": 46.872,
       "risk_reward": 1.5,
-      "rsi": 27.625593179301703,
-      "atr_pct": 2.943277439149488,
+      "rsi": 25.461993984208547,
+      "atr_pct": 1.534498253281741,
       "notes": [
-        "RSI: 27.6 — Bollinger alt bandına yakın (VALUE)"
+        "RSI: 25.5 — Bollinger alt bandına yakın (DEFENSIVE)"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": -2.11
-    },
-    {
-      "ticker": "PNC",
-      "exchange": "NYSE",
-      "group": "VALUE",
-      "company_name": "PNC Financial",
-      "signal_direction": "OVERSOLD",
-      "signal_type": "OVERSOLD",
-      "confidence_score": 70,
-      "entry_price": 200.75,
-      "stop_loss": 194.8414,
-      "target_price": 210.7875,
-      "risk_reward": 1.5,
-      "rsi": 27.991836022732045,
-      "atr_pct": 2.943247489881694,
-      "notes": [
-        "RSI: 28.0 — Bollinger alt bandına yakın (VALUE)"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": -3.46
-    },
-    {
-      "ticker": "UBER",
-      "exchange": "NASDAQ",
-      "group": "GROWTH",
-      "company_name": "Uber",
-      "signal_direction": "OVERSOLD",
-      "signal_type": "OVERSOLD",
-      "confidence_score": 70,
-      "entry_price": 60.55,
-      "stop_loss": 58.307,
-      "target_price": 63.5775,
-      "risk_reward": 1.5,
-      "rsi": 28.87028393813611,
-      "atr_pct": 3.7043766453835327,
-      "notes": [
-        "RSI: 28.9 — Bollinger alt bandına yakın (GROWTH)"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": -1.66
-    },
-    {
-      "ticker": "BAC",
-      "exchange": "NYSE",
-      "group": "VALUE",
-      "company_name": "Bank of America",
-      "signal_direction": "OVERSOLD",
-      "signal_type": "OVERSOLD",
-      "confidence_score": 70,
-      "entry_price": 45.32,
-      "stop_loss": 44.1866,
-      "target_price": 47.586,
-      "risk_reward": 1.5,
-      "rsi": 29.45878964143084,
-      "atr_pct": 2.5009293705230293,
-      "notes": [
-        "RSI: 29.5 — Bollinger alt bandına yakın (VALUE)"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": -2.41
-    },
-    {
-      "ticker": "TFC",
-      "exchange": "NYSE",
-      "group": "VALUE",
-      "company_name": "Truist Financial",
-      "signal_direction": "OVERSOLD",
-      "signal_type": "OVERSOLD",
-      "confidence_score": 70,
-      "entry_price": 42.93,
-      "stop_loss": 41.655,
-      "target_price": 45.0765,
-      "risk_reward": 1.5,
-      "rsi": 29.89247470608359,
-      "atr_pct": 2.969950173460761,
-      "notes": [
-        "RSI: 29.9 — Bollinger alt bandına yakın (VALUE)"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": -3.42
-    },
-    {
-      "ticker": "MTB",
-      "exchange": "NYSE",
-      "group": "VALUE",
-      "company_name": "M&T Bank",
-      "signal_direction": "OVERSOLD",
-      "signal_type": "OVERSOLD",
-      "confidence_score": 70,
-      "entry_price": 195.01,
-      "stop_loss": 189.9602,
-      "target_price": 204.7605,
-      "risk_reward": 1.5,
-      "rsi": 29.927485490748367,
-      "atr_pct": 2.589520443316044,
-      "notes": [
-        "RSI: 29.9 — Bollinger alt bandına yakın (VALUE)"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": -2.75
-    },
-    {
-      "ticker": "MSFT",
-      "exchange": "NASDAQ",
-      "group": "GROWTH",
-      "company_name": "Microsoft",
-      "signal_direction": "OVERSOLD",
-      "signal_type": "OVERSOLD",
-      "confidence_score": 70,
-      "entry_price": 441.6,
-      "stop_loss": 424.875,
-      "target_price": 463.68,
-      "risk_reward": 1.5,
-      "rsi": 29.990136934841956,
-      "atr_pct": 3.7873639793641862,
-      "notes": [
-        "RSI: 30.0 — Bollinger alt bandına yakın (GROWTH)"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": -3.56
-    },
-    {
-      "ticker": "ALGN",
-      "exchange": "NASDAQ",
-      "group": "GROWTH",
-      "company_name": "Align Tech",
-      "signal_direction": "OVERSOLD",
-      "signal_type": "OVERSOLD",
-      "confidence_score": 70,
-      "entry_price": 144.96,
-      "stop_loss": 139.6122,
-      "target_price": 152.208,
-      "risk_reward": 1.5,
-      "rsi": 31.089416499814362,
-      "atr_pct": 3.689193885543418,
-      "notes": [
-        "RSI: 31.1 — Bollinger alt bandına yakın (GROWTH)"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": -5.79
+      "price_change_pct": -2.04
     },
     {
       "ticker": "NOW",
@@ -595,18 +449,123 @@
       "signal_direction": "OVERSOLD",
       "signal_type": "OVERSOLD",
       "confidence_score": 70,
-      "entry_price": 79.95,
-      "stop_loss": 75.7443,
-      "target_price": 83.9475,
+      "entry_price": 75.55,
+      "stop_loss": 71.4407,
+      "target_price": 79.3275,
       "risk_reward": 1.5,
-      "rsi": 31.914027343910746,
-      "atr_pct": 5.260431263317359,
+      "rsi": 28.309359290104126,
+      "atr_pct": 5.439159386030325,
       "notes": [
-        "RSI: 31.9 — Bollinger alt bandına yakın (GROWTH)"
+        "RSI: 28.3 — Bollinger alt bandına yakın (GROWTH)"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": -4.8
+      "price_change_pct": -5.5
+    },
+    {
+      "ticker": "MTB",
+      "exchange": "NYSE",
+      "group": "VALUE",
+      "company_name": "M&T Bank",
+      "signal_direction": "OVERSOLD",
+      "signal_type": "OVERSOLD",
+      "confidence_score": 70,
+      "entry_price": 190.81,
+      "stop_loss": 185.9082,
+      "target_price": 200.3505,
+      "risk_reward": 1.5,
+      "rsi": 28.495713594742895,
+      "atr_pct": 2.5689433616978548,
+      "notes": [
+        "RSI: 28.5 — Bollinger alt bandına yakın (VALUE)"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": -2.15
+    },
+    {
+      "ticker": "PNC",
+      "exchange": "NYSE",
+      "group": "VALUE",
+      "company_name": "PNC Financial",
+      "signal_direction": "OVERSOLD",
+      "signal_type": "OVERSOLD",
+      "confidence_score": 70,
+      "entry_price": 197.44,
+      "stop_loss": 191.9129,
+      "target_price": 207.312,
+      "risk_reward": 1.5,
+      "rsi": 29.16002829487674,
+      "atr_pct": 2.7994028351617573,
+      "notes": [
+        "RSI: 29.2 — Bollinger alt bandına yakın (VALUE)"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": -1.65
+    },
+    {
+      "ticker": "HUBS",
+      "exchange": "NASDAQ",
+      "group": "GROWTH",
+      "company_name": "HubSpot",
+      "signal_direction": "OVERSOLD",
+      "signal_type": "OVERSOLD",
+      "confidence_score": 70,
+      "entry_price": 167.28,
+      "stop_loss": 156.7765,
+      "target_price": 175.644,
+      "risk_reward": 1.5,
+      "rsi": 31.059523183493567,
+      "atr_pct": 6.278992526899323,
+      "notes": [
+        "RSI: 31.1 — Bollinger alt bandına yakın (GROWTH)"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": -3.57
+    },
+    {
+      "ticker": "MSFT",
+      "exchange": "NASDAQ",
+      "group": "GROWTH",
+      "company_name": "Microsoft",
+      "signal_direction": "OVERSOLD",
+      "signal_type": "OVERSOLD",
+      "confidence_score": 70,
+      "entry_price": 439.91,
+      "stop_loss": 424.2721,
+      "target_price": 461.9055,
+      "risk_reward": 1.5,
+      "rsi": 32.78804109261286,
+      "atr_pct": 3.55478540826954,
+      "notes": [
+        "RSI: 32.8 — Bollinger alt bandına yakın (GROWTH)"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": -0.38
+    },
+    {
+      "ticker": "UBER",
+      "exchange": "NASDAQ",
+      "group": "GROWTH",
+      "company_name": "Uber",
+      "signal_direction": "OVERSOLD",
+      "signal_type": "OVERSOLD",
+      "confidence_score": 70,
+      "entry_price": 60.37,
+      "stop_loss": 58.3881,
+      "target_price": 63.3885,
+      "risk_reward": 1.5,
+      "rsi": 34.499982643120816,
+      "atr_pct": 3.2829695613800363,
+      "notes": [
+        "RSI: 34.5 — Bollinger alt bandına yakın (GROWTH)"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": -0.3
     }
   ]
 }
