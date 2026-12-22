@@ -1,160 +1,73 @@
 {
-  "last_updated": "21 December 2026, 06:18",
-  "last_updated_iso": "2026-12-21T06:18:51.650887",
+  "last_updated": "22 December 2026, 06:18",
+  "last_updated_iso": "2026-12-22T06:18:17.575101",
   "run_type": "scheduled",
   "cycle_info": {
     "current_index": 396,
     "total_tickers": 396,
     "cycle_progress_pct": 100.0,
     "days_per_full_cycle": 1,
-    "last_run_date": "2026-12-21"
+    "last_run_date": "2026-12-22"
   },
   "summary": {
     "analyzed": 396,
-    "buy": 6,
-    "sell": 24,
-    "oversold": 23
+    "buy": 4,
+    "sell": 27,
+    "oversold": 5
   },
   "buy": [
     {
-      "ticker": "BLND.LON",
-      "exchange": "LSE",
-      "group": "VALUE",
-      "company_name": "British Land",
-      "signal_direction": "BUY",
-      "signal_type": "SWING",
-      "confidence_score": 90,
-      "entry_price": 441.6,
-      "stop_loss": 426.5938,
-      "target_price": 471.6124,
-      "risk_reward": 2.0,
-      "rsi": 54.276843202015044,
-      "atr_pct": 1.6990731316535845,
-      "notes": [
-        "OBV yükseliş",
-        "Hacim 2.3x"
-      ],
-      "score_breakdown": {
-        "RSI optimal bant": 20,
-        "MACD pozitif": 20,
-        "Hacim >1.5x": 15,
-        "EMA20>EMA50": 15,
-        "EMA50>EMA200": 10,
-        "Haber nötr": 10
-      },
-      "veto_reasons": [],
-      "price_change_pct": 1.47
-    },
-    {
-      "ticker": "HWM",
+      "ticker": "PWR",
       "exchange": "NYSE",
       "group": "GROWTH",
       "company_name": "",
       "signal_direction": "BUY",
       "signal_type": "SWING",
-      "confidence_score": 80,
-      "entry_price": 240.38,
-      "stop_loss": 226.3657,
-      "target_price": 268.4086,
+      "confidence_score": 75,
+      "entry_price": 662.64,
+      "stop_loss": 604.7815,
+      "target_price": 778.3571,
       "risk_reward": 2.0,
-      "rsi": 67.17653755508553,
-      "atr_pct": 2.9150275192499087,
+      "rsi": 52.06957020054471,
+      "atr_pct": 4.365761410820432,
       "notes": [
-        "Insider net alış",
+        "Güçlü büyüme trendi (EMA20>50>200)",
         "OBV yükseliş"
       ],
       "score_breakdown": {
         "RSI optimal bant": 20,
         "MACD pozitif": 20,
-        "Hacim >1.5x": 15,
-        "EMA20>EMA50": 15,
-        "Haber nötr": 10
-      },
-      "veto_reasons": [],
-      "price_change_pct": -0.22
-    },
-    {
-      "ticker": "IHG.LON",
-      "exchange": "LSE",
-      "group": "VALUE",
-      "company_name": "IHG Hotels",
-      "signal_direction": "BUY",
-      "signal_type": "SWING",
-      "confidence_score": 80,
-      "entry_price": 173.3,
-      "stop_loss": 168.993,
-      "target_price": 189.4143,
-      "risk_reward": 3.74,
-      "rsi": 46.0,
-      "atr_pct": 2.324622574532127,
-      "notes": [
-        "Hacim 2.2x"
-      ],
-      "score_breakdown": {
-        "RSI optimal bant": 20,
-        "Hacim >1.5x": 15,
         "EMA20>EMA50": 15,
         "EMA50>EMA200": 10,
-        "Desteğe yakın": 10,
         "Haber nötr": 10
       },
       "veto_reasons": [],
-      "price_change_pct": 0.61
+      "price_change_pct": 0.7
     },
     {
-      "ticker": "MKS.LON",
-      "exchange": "LSE",
+      "ticker": "KHC",
+      "exchange": "NYSE",
       "group": "VALUE",
-      "company_name": "Marks & Spencer",
+      "company_name": "Kraft Heinz",
       "signal_direction": "BUY",
       "signal_type": "SWING",
-      "confidence_score": 80,
-      "entry_price": 419.6,
-      "stop_loss": 409.266,
-      "target_price": 458.7715,
-      "risk_reward": 3.79,
-      "rsi": 41.7276794929881,
-      "atr_pct": 2.3338564814178424,
+      "confidence_score": 65,
+      "entry_price": 23.54,
+      "stop_loss": 22.7106,
+      "target_price": 26.5616,
+      "risk_reward": 3.64,
+      "rsi": 40.86469812583403,
+      "atr_pct": 3.2089876902985175,
       "notes": [],
       "score_breakdown": {
         "RSI optimal bant": 20,
-        "Hacim >1.5x": 15,
         "EMA20>EMA50": 15,
         "EMA50>EMA200": 10,
         "Desteğe yakın": 10,
         "Haber nötr": 10
       },
       "veto_reasons": [],
-      "price_change_pct": 0.82
-    },
-    {
-      "ticker": "TSCO.LON",
-      "exchange": "LSE",
-      "group": "VALUE",
-      "company_name": "Tesco",
-      "signal_direction": "BUY",
-      "signal_type": "SWING",
-      "confidence_score": 80,
-      "entry_price": 533.8,
-      "stop_loss": 523.314,
-      "target_price": 573.008,
-      "risk_reward": 3.74,
-      "rsi": 49.23468573497183,
-      "atr_pct": 1.8362694898713017,
-      "notes": [
-        "Alt Bollinger bandına yakın",
-        "Hacim 2.5x"
-      ],
-      "score_breakdown": {
-        "RSI optimal bant": 20,
-        "Hacim >1.5x": 15,
-        "EMA20>EMA50": 15,
-        "EMA50>EMA200": 10,
-        "Desteğe yakın": 10,
-        "Haber nötr": 10
-      },
-      "veto_reasons": [],
-      "price_change_pct": 0.49
+      "price_change_pct": 0.21
     },
     {
       "ticker": "SO",
@@ -163,135 +76,59 @@
       "company_name": "Southern Company",
       "signal_direction": "BUY",
       "signal_type": "POSITION",
-      "confidence_score": 80,
-      "entry_price": 91.78,
+      "confidence_score": 65,
+      "entry_price": 92.14,
       "stop_loss": 89.5455,
-      "target_price": 102.6429,
-      "risk_reward": 4.86,
-      "rsi": 35.180986590740986,
-      "atr_pct": 1.4794697248910074,
+      "target_price": 103.0371,
+      "risk_reward": 4.2,
+      "rsi": 39.07656883634615,
+      "atr_pct": 1.4783403997912532,
       "notes": [
         "Insider net alış",
         "Savunma hissesi destek bölgesinde"
       ],
       "score_breakdown": {
         "RSI optimal bant": 20,
-        "Hacim >1.5x": 15,
         "EMA20>EMA50": 15,
         "EMA50>EMA200": 10,
         "Desteğe yakın": 10,
         "Haber nötr": 10
       },
       "veto_reasons": [],
-      "price_change_pct": 0.09
+      "price_change_pct": 0.39
+    },
+    {
+      "ticker": "PSA",
+      "exchange": "NYSE",
+      "group": "DEFENSIVE",
+      "company_name": "Public Storage",
+      "signal_direction": "BUY",
+      "signal_type": "POSITION",
+      "confidence_score": 65,
+      "entry_price": 320.59,
+      "stop_loss": 309.969,
+      "target_price": 366.5507,
+      "risk_reward": 4.33,
+      "rsi": 43.19873917157796,
+      "atr_pct": 1.7920351126324114,
+      "notes": [
+        "Insider net alış",
+        "Savunma hissesi destek bölgesinde",
+        "Alt Bollinger bandına yakın",
+        "OBV yükseliş"
+      ],
+      "score_breakdown": {
+        "RSI optimal bant": 20,
+        "EMA20>EMA50": 15,
+        "EMA50>EMA200": 10,
+        "Desteğe yakın": 10,
+        "Haber nötr": 10
+      },
+      "veto_reasons": [],
+      "price_change_pct": -1.07
     }
   ],
   "sell": [
-    {
-      "ticker": "SELEC.IST",
-      "exchange": "BIST",
-      "group": "BIST",
-      "company_name": "Selçuk Ecza",
-      "signal_direction": "SELL",
-      "signal_type": "SELL",
-      "confidence_score": 65,
-      "entry_price": 106.4,
-      "stop_loss": 114.3964,
-      "target_price": 90.4071,
-      "risk_reward": 2.0,
-      "rsi": 75.26364552582004,
-      "atr_pct": 7.5154385374991755,
-      "notes": [
-        "[BIST] Sat: RSI 75.3, EMA20<EMA50"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": 5.66
-    },
-    {
-      "ticker": "REL.LON",
-      "exchange": "LSE",
-      "group": "DEFENSIVE",
-      "company_name": "RELX",
-      "signal_direction": "SELL",
-      "signal_type": "SELL",
-      "confidence_score": 65,
-      "entry_price": 3252.0,
-      "stop_loss": 3323.0127,
-      "target_price": 3109.9746,
-      "risk_reward": 2.0,
-      "rsi": 67.22846441947566,
-      "atr_pct": 2.1836627537243563,
-      "notes": [
-        "[DEFENSIVE] Sat: RSI 67.2, MACD negatif"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": 1.21
-    },
-    {
-      "ticker": "PETS.LON",
-      "exchange": "LSE",
-      "group": "DEFENSIVE",
-      "company_name": "",
-      "signal_direction": "SELL",
-      "signal_type": "SELL",
-      "confidence_score": 65,
-      "entry_price": 288.4,
-      "stop_loss": 295.2872,
-      "target_price": 274.6255,
-      "risk_reward": 2.0,
-      "rsi": 65.86606934164394,
-      "atr_pct": 2.3880842932929474,
-      "notes": [
-        "[DEFENSIVE] Sat: RSI 65.9, MACD negatif"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": 1.19
-    },
-    {
-      "ticker": "ORIT.LON",
-      "exchange": "LSE",
-      "group": "DEFENSIVE",
-      "company_name": "Octopus Renewables",
-      "signal_direction": "SELL",
-      "signal_type": "SELL",
-      "confidence_score": 65,
-      "entry_price": 60.7,
-      "stop_loss": 62.0606,
-      "target_price": 57.9787,
-      "risk_reward": 2.0,
-      "rsi": 50.84747625676381,
-      "atr_pct": 2.2415857533834433,
-      "notes": [
-        "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": 2.02
-    },
-    {
-      "ticker": "LOGO.IST",
-      "exchange": "BIST",
-      "group": "BIST",
-      "company_name": "Logo Yazılım",
-      "signal_direction": "SELL",
-      "signal_type": "SELL",
-      "confidence_score": 65,
-      "entry_price": 114.7,
-      "stop_loss": 119.2786,
-      "target_price": 105.5429,
-      "risk_reward": 2.0,
-      "rsi": 50.50760634966863,
-      "atr_pct": 3.991778859185699,
-      "notes": [
-        "[BIST] Sat: MACD negatif, EMA20<EMA50"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": -3.86
-    },
     {
       "ticker": "AEP",
       "exchange": "NYSE",
@@ -300,81 +137,81 @@
       "signal_direction": "SELL",
       "signal_type": "SELL",
       "confidence_score": 65,
-      "entry_price": 124.0,
-      "stop_loss": 126.6164,
-      "target_price": 118.7671,
+      "entry_price": 124.05,
+      "stop_loss": 126.6529,
+      "target_price": 118.8443,
       "risk_reward": 2.0,
-      "rsi": 43.067043722582966,
-      "atr_pct": 2.110022883261404,
+      "rsi": 40.613033399786026,
+      "atr_pct": 2.098232368569394,
       "notes": [
         "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": 0.37
+      "price_change_pct": 0.04
     },
     {
-      "ticker": "BRISA.IST",
-      "exchange": "BIST",
-      "group": "BIST",
-      "company_name": "",
-      "signal_direction": "SELL",
-      "signal_type": "SELL",
-      "confidence_score": 65,
-      "entry_price": 67.5,
-      "stop_loss": 70.0893,
-      "target_price": 62.3214,
-      "risk_reward": 2.0,
-      "rsi": 42.60355430275046,
-      "atr_pct": 3.8359772212921626,
-      "notes": [
-        "[BIST] Sat: MACD negatif, EMA20<EMA50"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": -0.81
-    },
-    {
-      "ticker": "LGEN.LON",
-      "exchange": "LSE",
+      "ticker": "FE",
+      "exchange": "NYSE",
       "group": "DEFENSIVE",
-      "company_name": "Legal & General",
+      "company_name": "FirstEnergy",
       "signal_direction": "SELL",
       "signal_type": "SELL",
       "confidence_score": 65,
-      "entry_price": 294.4,
-      "stop_loss": 299.1643,
-      "target_price": 284.8714,
+      "entry_price": 44.9,
+      "stop_loss": 45.605,
+      "target_price": 43.49,
       "risk_reward": 2.0,
-      "rsi": 42.35290949726688,
-      "atr_pct": 1.618302420290707,
+      "rsi": 29.545459919276595,
+      "atr_pct": 1.570154465012576,
       "notes": [
         "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": 0.65
+      "price_change_pct": 0.49
     },
     {
-      "ticker": "ALKIM.IST",
-      "exchange": "BIST",
-      "group": "BIST",
-      "company_name": "Alkim Kimya",
+      "ticker": "EXC",
+      "exchange": "NYSE",
+      "group": "DEFENSIVE",
+      "company_name": "Exelon",
       "signal_direction": "SELL",
       "signal_type": "SELL",
       "confidence_score": 65,
-      "entry_price": 10.06,
-      "stop_loss": 10.4507,
-      "target_price": 9.2786,
+      "entry_price": 43.38,
+      "stop_loss": 44.1056,
+      "target_price": 41.9287,
       "risk_reward": 2.0,
-      "rsi": 41.312742307914654,
-      "atr_pct": 3.8838391686972193,
+      "rsi": 27.892408783068063,
+      "atr_pct": 1.6727323763777218,
       "notes": [
-        "[BIST] Sat: MACD negatif, EMA20<EMA50"
+        "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": 0.2
+      "price_change_pct": -0.12
+    },
+    {
+      "ticker": "PPL",
+      "exchange": "NYSE",
+      "group": "DEFENSIVE",
+      "company_name": "PPL Corp",
+      "signal_direction": "SELL",
+      "signal_type": "SELL",
+      "confidence_score": 65,
+      "entry_price": 32.83,
+      "stop_loss": 33.4209,
+      "target_price": 31.6482,
+      "risk_reward": 2.0,
+      "rsi": 26.083617321043917,
+      "atr_pct": 1.7998071318751352,
+      "notes": [
+        "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": 0.0
     },
     {
       "ticker": "PRU.LON",
@@ -384,18 +221,123 @@
       "signal_direction": "SELL",
       "signal_type": "SELL",
       "confidence_score": 65,
-      "entry_price": 926.6,
-      "stop_loss": 947.2235,
-      "target_price": 885.3528,
-      "risk_reward": 2.0,
-      "rsi": 39.507604351885966,
-      "atr_pct": 2.225725764788068,
+      "entry_price": null,
+      "stop_loss": null,
+      "target_price": null,
+      "risk_reward": null,
+      "rsi": null,
+      "atr_pct": null,
       "notes": [
         "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": 0.74
+      "price_change_pct": null
+    },
+    {
+      "ticker": "LGEN.LON",
+      "exchange": "LSE",
+      "group": "DEFENSIVE",
+      "company_name": "Legal & General",
+      "signal_direction": "SELL",
+      "signal_type": "SELL",
+      "confidence_score": 65,
+      "entry_price": null,
+      "stop_loss": null,
+      "target_price": null,
+      "risk_reward": null,
+      "rsi": null,
+      "atr_pct": null,
+      "notes": [
+        "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": null
+    },
+    {
+      "ticker": "ORIT.LON",
+      "exchange": "LSE",
+      "group": "DEFENSIVE",
+      "company_name": "Octopus Renewables",
+      "signal_direction": "SELL",
+      "signal_type": "SELL",
+      "confidence_score": 65,
+      "entry_price": null,
+      "stop_loss": null,
+      "target_price": null,
+      "risk_reward": null,
+      "rsi": null,
+      "atr_pct": null,
+      "notes": [
+        "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": null
+    },
+    {
+      "ticker": "ISCTR.IST",
+      "exchange": "BIST",
+      "group": "BIST",
+      "company_name": "İş Bankası",
+      "signal_direction": "SELL",
+      "signal_type": "SELL",
+      "confidence_score": 65,
+      "entry_price": null,
+      "stop_loss": null,
+      "target_price": null,
+      "risk_reward": null,
+      "rsi": null,
+      "atr_pct": null,
+      "notes": [
+        "[BIST] Sat: MACD negatif, EMA20<EMA50"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": null
+    },
+    {
+      "ticker": "VAKBN.IST",
+      "exchange": "BIST",
+      "group": "BIST",
+      "company_name": "Vakıfbank",
+      "signal_direction": "SELL",
+      "signal_type": "SELL",
+      "confidence_score": 65,
+      "entry_price": null,
+      "stop_loss": null,
+      "target_price": null,
+      "risk_reward": null,
+      "rsi": null,
+      "atr_pct": null,
+      "notes": [
+        "[BIST] Sat: MACD negatif, EMA20<EMA50"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": null
+    },
+    {
+      "ticker": "YKBNK.IST",
+      "exchange": "BIST",
+      "group": "BIST",
+      "company_name": "Yapı Kredi",
+      "signal_direction": "SELL",
+      "signal_type": "SELL",
+      "confidence_score": 65,
+      "entry_price": null,
+      "stop_loss": null,
+      "target_price": null,
+      "risk_reward": null,
+      "rsi": null,
+      "atr_pct": null,
+      "notes": [
+        "[BIST] Sat: MACD negatif, EMA20<EMA50"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": null
     }
   ],
   "oversold": [
@@ -407,39 +349,18 @@
       "signal_direction": "OVERSOLD",
       "signal_type": "OVERSOLD",
       "confidence_score": 70,
-      "entry_price": 64.02,
-      "stop_loss": 60.9257,
-      "target_price": 67.221,
+      "entry_price": 62.88,
+      "stop_loss": 59.76,
+      "target_price": 66.024,
       "risk_reward": 1.5,
-      "rsi": 14.47473143512957,
-      "atr_pct": 4.833310387037976,
+      "rsi": 14.987937296998538,
+      "atr_pct": 4.961831578119935,
       "notes": [
-        "RSI: 14.5 — Bollinger alt bandına yakın (VALUE)"
+        "RSI: 15.0 — Bollinger alt bandına yakın (VALUE)"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": -3.13
-    },
-    {
-      "ticker": "NVR",
-      "exchange": "NYSE",
-      "group": "VALUE",
-      "company_name": "NVR Inc",
-      "signal_direction": "OVERSOLD",
-      "signal_type": "OVERSOLD",
-      "confidence_score": 70,
-      "entry_price": 4857.2002,
-      "stop_loss": 4669.2937,
-      "target_price": 5100.0602,
-      "risk_reward": 1.5,
-      "rsi": 15.680837882226712,
-      "atr_pct": 3.8686181640031765,
-      "notes": [
-        "RSI: 15.7 — Bollinger alt bandına yakın (VALUE)"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": -3.16
+      "price_change_pct": -1.78
     },
     {
       "ticker": "DHI",
@@ -449,102 +370,39 @@
       "signal_direction": "OVERSOLD",
       "signal_type": "OVERSOLD",
       "confidence_score": 70,
-      "entry_price": 130.6,
-      "stop_loss": 126.2686,
-      "target_price": 137.13,
+      "entry_price": 128.23,
+      "stop_loss": 123.96,
+      "target_price": 134.6415,
       "risk_reward": 1.5,
-      "rsi": 18.66467864610547,
-      "atr_pct": 3.316561573750905,
+      "rsi": 19.347875573495415,
+      "atr_pct": 3.3299548818462497,
       "notes": [
-        "RSI: 18.7 — Bollinger alt bandına yakın (VALUE)"
+        "RSI: 19.3 — Bollinger alt bandına yakın (VALUE)"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": -1.32
+      "price_change_pct": -1.81
     },
     {
-      "ticker": "BRBY.LON",
-      "exchange": "LSE",
+      "ticker": "HD",
+      "exchange": "NYSE",
       "group": "VALUE",
-      "company_name": "Burberry",
+      "company_name": "Home Depot",
       "signal_direction": "OVERSOLD",
       "signal_type": "OVERSOLD",
       "confidence_score": 70,
-      "entry_price": 999.6,
-      "stop_loss": 964.8428,
-      "target_price": 1049.58,
+      "entry_price": 327.56,
+      "stop_loss": 320.7787,
+      "target_price": 343.938,
       "risk_reward": 1.5,
-      "rsi": 18.909465292731966,
-      "atr_pct": 3.4771050382336783,
+      "rsi": 22.693371570695916,
+      "atr_pct": 2.0702594624387887,
       "notes": [
-        "RSI: 18.9 — Bollinger alt bandına yakın (VALUE)"
+        "RSI: 22.7 — Bollinger alt bandına yakın (VALUE)"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": 0.06
-    },
-    {
-      "ticker": "MNDI.LON",
-      "exchange": "LSE",
-      "group": "VALUE",
-      "company_name": "Mondi",
-      "signal_direction": "OVERSOLD",
-      "signal_type": "OVERSOLD",
-      "confidence_score": 70,
-      "entry_price": 689.4,
-      "stop_loss": 664.559,
-      "target_price": 723.87,
-      "risk_reward": 1.5,
-      "rsi": 20.628931059037143,
-      "atr_pct": 3.6032798458905995,
-      "notes": [
-        "RSI: 20.6 — Bollinger alt bandına yakın (VALUE)"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": 0.09
-    },
-    {
-      "ticker": "ALFAS.IST",
-      "exchange": "BIST",
-      "group": "BIST",
-      "company_name": "Alfa Solar",
-      "signal_direction": "OVERSOLD",
-      "signal_type": "OVERSOLD",
-      "confidence_score": 70,
-      "entry_price": 19.51,
-      "stop_loss": 18.7686,
-      "target_price": 20.4855,
-      "risk_reward": 1.5,
-      "rsi": 21.14165109468918,
-      "atr_pct": 3.800248604742439,
-      "notes": [
-        "RSI: 21.1 — Bollinger alt bandına yakın (BIST)"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": -1.71
-    },
-    {
-      "ticker": "CEMTS.IST",
-      "exchange": "BIST",
-      "group": "BIST",
-      "company_name": "Çemtaş",
-      "signal_direction": "OVERSOLD",
-      "signal_type": "OVERSOLD",
-      "confidence_score": 70,
-      "entry_price": 5.12,
-      "stop_loss": 4.9629,
-      "target_price": 5.376,
-      "risk_reward": 1.5,
-      "rsi": 22.033880497316986,
-      "atr_pct": 3.069196231081146,
-      "notes": [
-        "RSI: 22.0 — Bollinger alt bandına yakın (BIST)"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": -5.01
+      "price_change_pct": -1.4
     },
     {
       "ticker": "PHM",
@@ -554,60 +412,39 @@
       "signal_direction": "OVERSOLD",
       "signal_type": "OVERSOLD",
       "confidence_score": 70,
-      "entry_price": 113.96,
-      "stop_loss": 109.9603,
-      "target_price": 119.658,
+      "entry_price": 112.0,
+      "stop_loss": 108.0712,
+      "target_price": 117.6,
       "risk_reward": 1.5,
-      "rsi": 22.991667069662498,
-      "atr_pct": 3.5097141315150426,
+      "rsi": 23.991625851458977,
+      "atr_pct": 3.5078479556980637,
       "notes": [
-        "RSI: 23.0 — Bollinger alt bandına yakın (VALUE)"
+        "RSI: 24.0 — Bollinger alt bandına yakın (VALUE)"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": -1.02
+      "price_change_pct": -1.72
     },
     {
-      "ticker": "SNGYO.IST",
-      "exchange": "BIST",
-      "group": "BIST",
-      "company_name": "Sinpaş GYO",
-      "signal_direction": "OVERSOLD",
-      "signal_type": "OVERSOLD",
-      "confidence_score": 70,
-      "entry_price": 2.04,
-      "stop_loss": 1.9564,
-      "target_price": 2.142,
-      "risk_reward": 1.5,
-      "rsi": 24.44445857294386,
-      "atr_pct": 4.096639834001896,
-      "notes": [
-        "RSI: 24.4 — Bollinger alt bandına yakın (BIST)"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": -3.32
-    },
-    {
-      "ticker": "NXT.LON",
-      "exchange": "LSE",
+      "ticker": "MDLZ",
+      "exchange": "NYSE",
       "group": "VALUE",
-      "company_name": "",
+      "company_name": "Mondelez",
       "signal_direction": "OVERSOLD",
       "signal_type": "OVERSOLD",
       "confidence_score": 70,
-      "entry_price": 14905.0,
-      "stop_loss": 14629.8721,
-      "target_price": 15650.25,
+      "entry_price": 62.71,
+      "stop_loss": 61.3993,
+      "target_price": 65.8455,
       "risk_reward": 1.5,
-      "rsi": 24.814691069285118,
-      "atr_pct": 1.8458767755574246,
+      "rsi": 25.57838272500834,
+      "atr_pct": 2.090119910474493,
       "notes": [
-        "RSI: 24.8 — Bollinger alt bandına yakın (VALUE)"
+        "RSI: 25.6 — Bollinger alt bandına yakın (VALUE)"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": 0.07
+      "price_change_pct": -0.63
     }
   ]
 }
