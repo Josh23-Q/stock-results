@@ -1,21 +1,103 @@
 {
-  "last_updated": "23 December 2026, 06:18",
-  "last_updated_iso": "2026-12-23T06:18:58.388215",
+  "last_updated": "24 December 2026, 06:18",
+  "last_updated_iso": "2026-12-24T06:18:39.573652",
   "run_type": "scheduled",
   "cycle_info": {
     "current_index": 396,
     "total_tickers": 396,
     "cycle_progress_pct": 100.0,
     "days_per_full_cycle": 1,
-    "last_run_date": "2026-12-23"
+    "last_run_date": "2026-12-24"
   },
   "summary": {
     "analyzed": 396,
-    "buy": 0,
-    "sell": 26,
-    "oversold": 1
+    "buy": 3,
+    "sell": 32,
+    "oversold": 0
   },
-  "buy": [],
+  "buy": [
+    {
+      "ticker": "SPGI",
+      "exchange": "NYSE",
+      "group": "VALUE",
+      "company_name": "S&P Global",
+      "signal_direction": "BUY",
+      "signal_type": "SWING",
+      "confidence_score": 75,
+      "entry_price": 468.76,
+      "stop_loss": 448.0072,
+      "target_price": 510.2657,
+      "risk_reward": 2.0,
+      "rsi": 54.47145209602089,
+      "atr_pct": 2.213590193423697,
+      "notes": [
+        "OBV yükseliş"
+      ],
+      "score_breakdown": {
+        "RSI optimal bant": 20,
+        "MACD pozitif": 20,
+        "EMA20>EMA50": 15,
+        "EMA50>EMA200": 10,
+        "Haber nötr": 10
+      },
+      "veto_reasons": [],
+      "price_change_pct": 0.43
+    },
+    {
+      "ticker": "HWM",
+      "exchange": "NYSE",
+      "group": "GROWTH",
+      "company_name": "",
+      "signal_direction": "BUY",
+      "signal_type": "SWING",
+      "confidence_score": 65,
+      "entry_price": 247.61,
+      "stop_loss": 233.9743,
+      "target_price": 274.8814,
+      "risk_reward": 2.0,
+      "rsi": 64.02207287427657,
+      "atr_pct": 2.753465457031266,
+      "notes": [
+        "Insider net alış",
+        "OBV yükseliş"
+      ],
+      "score_breakdown": {
+        "RSI optimal bant": 20,
+        "MACD pozitif": 20,
+        "EMA20>EMA50": 15,
+        "Haber nötr": 10
+      },
+      "veto_reasons": [],
+      "price_change_pct": 1.53
+    },
+    {
+      "ticker": "PEP",
+      "exchange": "NYSE",
+      "group": "VALUE",
+      "company_name": "PepsiCo",
+      "signal_direction": "BUY",
+      "signal_type": "POSITION",
+      "confidence_score": 65,
+      "entry_price": 139.7,
+      "stop_loss": 134.0057,
+      "target_price": 162.4771,
+      "risk_reward": 4.0,
+      "rsi": 54.059312811694916,
+      "atr_pct": 2.0380407751864467,
+      "notes": [
+        "Insider net alış",
+        "OBV yükseliş"
+      ],
+      "score_breakdown": {
+        "RSI optimal bant": 20,
+        "MACD pozitif": 20,
+        "EMA20>EMA50": 15,
+        "Haber nötr": 10
+      },
+      "veto_reasons": [],
+      "price_change_pct": 0.35
+    }
+  ],
   "sell": [
     {
       "ticker": "AEP",
@@ -25,60 +107,18 @@
       "signal_direction": "SELL",
       "signal_type": "SELL",
       "confidence_score": 65,
-      "entry_price": null,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward": null,
-      "rsi": null,
-      "atr_pct": null,
+      "entry_price": 125.46,
+      "stop_loss": 127.9064,
+      "target_price": 120.5671,
+      "risk_reward": 2.0,
+      "rsi": 37.87574100880017,
+      "atr_pct": 1.9499678616248726,
       "notes": [
         "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": null
-    },
-    {
-      "ticker": "EXC",
-      "exchange": "NYSE",
-      "group": "DEFENSIVE",
-      "company_name": "Exelon",
-      "signal_direction": "SELL",
-      "signal_type": "SELL",
-      "confidence_score": 65,
-      "entry_price": null,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward": null,
-      "rsi": null,
-      "atr_pct": null,
-      "notes": [
-        "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": null
-    },
-    {
-      "ticker": "PPL",
-      "exchange": "NYSE",
-      "group": "DEFENSIVE",
-      "company_name": "PPL Corp",
-      "signal_direction": "SELL",
-      "signal_type": "SELL",
-      "confidence_score": 65,
-      "entry_price": null,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward": null,
-      "rsi": null,
-      "atr_pct": null,
-      "notes": [
-        "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": null
+      "price_change_pct": 0.52
     },
     {
       "ticker": "FE",
@@ -88,18 +128,60 @@
       "signal_direction": "SELL",
       "signal_type": "SELL",
       "confidence_score": 65,
-      "entry_price": null,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward": null,
-      "rsi": null,
-      "atr_pct": null,
+      "entry_price": 45.43,
+      "stop_loss": 46.1129,
+      "target_price": 44.0643,
+      "risk_reward": 2.0,
+      "rsi": 32.60871695783253,
+      "atr_pct": 1.5030957933681393,
       "notes": [
         "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": null
+      "price_change_pct": 0.75
+    },
+    {
+      "ticker": "EXC",
+      "exchange": "NYSE",
+      "group": "DEFENSIVE",
+      "company_name": "Exelon",
+      "signal_direction": "SELL",
+      "signal_type": "SELL",
+      "confidence_score": 65,
+      "entry_price": 43.69,
+      "stop_loss": 44.39,
+      "target_price": 42.29,
+      "risk_reward": 2.0,
+      "rsi": 24.941667941198446,
+      "atr_pct": 1.60219722478177,
+      "notes": [
+        "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": 0.16
+    },
+    {
+      "ticker": "PPL",
+      "exchange": "NYSE",
+      "group": "DEFENSIVE",
+      "company_name": "PPL Corp",
+      "signal_direction": "SELL",
+      "signal_type": "SELL",
+      "confidence_score": 65,
+      "entry_price": 33.23,
+      "stop_loss": 33.7987,
+      "target_price": 32.0926,
+      "risk_reward": 2.0,
+      "rsi": 23.70645266962397,
+      "atr_pct": 1.7113675040806984,
+      "notes": [
+        "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": 0.61
     },
     {
       "ticker": "PRU.LON",
@@ -123,10 +205,10 @@
       "price_change_pct": null
     },
     {
-      "ticker": "LGEN.LON",
+      "ticker": "DOCS.LON",
       "exchange": "LSE",
       "group": "DEFENSIVE",
-      "company_name": "Legal & General",
+      "company_name": "",
       "signal_direction": "SELL",
       "signal_type": "SELL",
       "confidence_score": 65,
@@ -186,6 +268,27 @@
       "price_change_pct": null
     },
     {
+      "ticker": "AEFES.IST",
+      "exchange": "BIST",
+      "group": "BIST",
+      "company_name": "Anadolu Efes",
+      "signal_direction": "SELL",
+      "signal_type": "SELL",
+      "confidence_score": 65,
+      "entry_price": null,
+      "stop_loss": null,
+      "target_price": null,
+      "risk_reward": null,
+      "rsi": null,
+      "atr_pct": null,
+      "notes": [
+        "[BIST] Sat: MACD negatif, EMA20<EMA50"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": null
+    },
+    {
       "ticker": "SNGYO.IST",
       "exchange": "BIST",
       "group": "BIST",
@@ -205,50 +308,7 @@
       "score_breakdown": {},
       "veto_reasons": [],
       "price_change_pct": null
-    },
-    {
-      "ticker": "DOGUB.IST",
-      "exchange": "BIST",
-      "group": "BIST",
-      "company_name": "Doğuş Holding",
-      "signal_direction": "SELL",
-      "signal_type": "SELL",
-      "confidence_score": 65,
-      "entry_price": null,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward": null,
-      "rsi": null,
-      "atr_pct": null,
-      "notes": [
-        "[BIST] Sat: MACD negatif, EMA20<EMA50"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": null
     }
   ],
-  "oversold": [
-    {
-      "ticker": "ISGSY.IST",
-      "exchange": "BIST",
-      "group": "BIST",
-      "company_name": "İş Girişim",
-      "signal_direction": "OVERSOLD",
-      "signal_type": "OVERSOLD",
-      "confidence_score": 70,
-      "entry_price": 9.78,
-      "stop_loss": 9.4157,
-      "target_price": 10.269,
-      "risk_reward": 1.5,
-      "rsi": 15.12193079578337,
-      "atr_pct": 3.724803881384922,
-      "notes": [
-        "RSI: 15.1 — Bollinger alt bandına yakın (BIST)"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": -3.36
-    }
-  ]
+  "oversold": []
 }
