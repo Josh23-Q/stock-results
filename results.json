@@ -1,35 +1,35 @@
 {
-  "last_updated": "24 December 2026, 06:18",
-  "last_updated_iso": "2026-12-24T06:18:39.573652",
+  "last_updated": "25 December 2026, 06:18",
+  "last_updated_iso": "2026-12-25T06:18:33.164630",
   "run_type": "scheduled",
   "cycle_info": {
     "current_index": 396,
     "total_tickers": 396,
     "cycle_progress_pct": 100.0,
     "days_per_full_cycle": 1,
-    "last_run_date": "2026-12-24"
+    "last_run_date": "2026-12-25"
   },
   "summary": {
     "analyzed": 396,
-    "buy": 3,
-    "sell": 32,
+    "buy": 4,
+    "sell": 36,
     "oversold": 0
   },
   "buy": [
     {
-      "ticker": "SPGI",
+      "ticker": "BRK.B",
       "exchange": "NYSE",
       "group": "VALUE",
-      "company_name": "S&P Global",
+      "company_name": "Berkshire Hathaway",
       "signal_direction": "BUY",
       "signal_type": "SWING",
       "confidence_score": 75,
-      "entry_price": 468.76,
-      "stop_loss": 448.0072,
-      "target_price": 510.2657,
+      "entry_price": 587.84,
+      "stop_loss": 572.0514,
+      "target_price": 619.4172,
       "risk_reward": 2.0,
-      "rsi": 54.47145209602089,
-      "atr_pct": 2.213590193423697,
+      "rsi": 54.54546310950336,
+      "atr_pct": 1.3429319386871175,
       "notes": [
         "OBV yükseliş"
       ],
@@ -41,25 +41,52 @@
         "Haber nötr": 10
       },
       "veto_reasons": [],
-      "price_change_pct": 0.43
+      "price_change_pct": 0.41
     },
     {
-      "ticker": "HWM",
+      "ticker": "CNP",
       "exchange": "NYSE",
+      "group": "DEFENSIVE",
+      "company_name": "CenterPoint Energy",
+      "signal_direction": "BUY",
+      "signal_type": "SWING",
+      "confidence_score": 75,
+      "entry_price": 40.84,
+      "stop_loss": 39.3157,
+      "target_price": 43.8886,
+      "risk_reward": 2.0,
+      "rsi": 41.925452225617015,
+      "atr_pct": 1.8661672955575204,
+      "notes": [
+        "OBV yükseliş"
+      ],
+      "score_breakdown": {
+        "RSI optimal bant": 20,
+        "MACD pozitif": 20,
+        "EMA20>EMA50": 15,
+        "EMA50>EMA200": 10,
+        "Haber nötr": 10
+      },
+      "veto_reasons": [],
+      "price_change_pct": 1.04
+    },
+    {
+      "ticker": "FTAI",
+      "exchange": "NASDAQ",
       "group": "GROWTH",
       "company_name": "",
       "signal_direction": "BUY",
       "signal_type": "SWING",
       "confidence_score": 65,
-      "entry_price": 247.61,
-      "stop_loss": 233.9743,
-      "target_price": 274.8814,
+      "entry_price": 200.11,
+      "stop_loss": 181.3019,
+      "target_price": 237.7263,
       "risk_reward": 2.0,
-      "rsi": 64.02207287427657,
-      "atr_pct": 2.753465457031266,
+      "rsi": 63.314281329721084,
+      "atr_pct": 4.699450374448005,
       "notes": [
-        "Insider net alış",
-        "OBV yükseliş"
+        "OBV yükseliş",
+        "52H yüksüğünden %38 aşağıda"
       ],
       "score_breakdown": {
         "RSI optimal bant": 20,
@@ -68,79 +95,36 @@
         "Haber nötr": 10
       },
       "veto_reasons": [],
-      "price_change_pct": 1.53
+      "price_change_pct": 0.25
     },
     {
-      "ticker": "PEP",
+      "ticker": "SPGI",
       "exchange": "NYSE",
       "group": "VALUE",
-      "company_name": "PepsiCo",
+      "company_name": "S&P Global",
       "signal_direction": "BUY",
-      "signal_type": "POSITION",
+      "signal_type": "SWING",
       "confidence_score": 65,
-      "entry_price": 139.7,
-      "stop_loss": 134.0057,
-      "target_price": 162.4771,
-      "risk_reward": 4.0,
-      "rsi": 54.059312811694916,
-      "atr_pct": 2.0380407751864467,
+      "entry_price": 470.15,
+      "stop_loss": 450.5043,
+      "target_price": 509.4414,
+      "risk_reward": 2.0,
+      "rsi": 50.624284593718514,
+      "atr_pct": 2.089302202661554,
       "notes": [
-        "Insider net alış",
         "OBV yükseliş"
       ],
       "score_breakdown": {
         "RSI optimal bant": 20,
         "MACD pozitif": 20,
         "EMA20>EMA50": 15,
-        "Haber nötr": 10
+        "EMA50>EMA200": 10
       },
       "veto_reasons": [],
-      "price_change_pct": 0.35
+      "price_change_pct": 0.3
     }
   ],
   "sell": [
-    {
-      "ticker": "AEP",
-      "exchange": "NYSE",
-      "group": "DEFENSIVE",
-      "company_name": "American Electric Power",
-      "signal_direction": "SELL",
-      "signal_type": "SELL",
-      "confidence_score": 65,
-      "entry_price": 125.46,
-      "stop_loss": 127.9064,
-      "target_price": 120.5671,
-      "risk_reward": 2.0,
-      "rsi": 37.87574100880017,
-      "atr_pct": 1.9499678616248726,
-      "notes": [
-        "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": 0.52
-    },
-    {
-      "ticker": "FE",
-      "exchange": "NYSE",
-      "group": "DEFENSIVE",
-      "company_name": "FirstEnergy",
-      "signal_direction": "SELL",
-      "signal_type": "SELL",
-      "confidence_score": 65,
-      "entry_price": 45.43,
-      "stop_loss": 46.1129,
-      "target_price": 44.0643,
-      "risk_reward": 2.0,
-      "rsi": 32.60871695783253,
-      "atr_pct": 1.5030957933681393,
-      "notes": [
-        "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": 0.75
-    },
     {
       "ticker": "EXC",
       "exchange": "NYSE",
@@ -149,18 +133,18 @@
       "signal_direction": "SELL",
       "signal_type": "SELL",
       "confidence_score": 65,
-      "entry_price": 43.69,
-      "stop_loss": 44.39,
-      "target_price": 42.29,
+      "entry_price": 44.05,
+      "stop_loss": 44.7386,
+      "target_price": 42.6729,
       "risk_reward": 2.0,
-      "rsi": 24.941667941198446,
-      "atr_pct": 1.60219722478177,
+      "rsi": 28.918300546268625,
+      "atr_pct": 1.5631586762788707,
       "notes": [
         "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": 0.16
+      "price_change_pct": 0.82
     },
     {
       "ticker": "PPL",
@@ -170,18 +154,18 @@
       "signal_direction": "SELL",
       "signal_type": "SELL",
       "confidence_score": 65,
-      "entry_price": 33.23,
-      "stop_loss": 33.7987,
-      "target_price": 32.0926,
+      "entry_price": 33.46,
+      "stop_loss": 34.0169,
+      "target_price": 32.3463,
       "risk_reward": 2.0,
-      "rsi": 23.70645266962397,
-      "atr_pct": 1.7113675040806984,
+      "rsi": 26.33903452517832,
+      "atr_pct": 1.664259225497198,
       "notes": [
         "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": 0.61
+      "price_change_pct": 0.69
     },
     {
       "ticker": "PRU.LON",
@@ -247,10 +231,52 @@
       "price_change_pct": null
     },
     {
+      "ticker": "VESBE.IST",
+      "exchange": "BIST",
+      "group": "BIST",
+      "company_name": "Vestel Beyaz Eşya",
+      "signal_direction": "SELL",
+      "signal_type": "SELL",
+      "confidence_score": 65,
+      "entry_price": null,
+      "stop_loss": null,
+      "target_price": null,
+      "risk_reward": null,
+      "rsi": null,
+      "atr_pct": null,
+      "notes": [
+        "[BIST] Sat: MACD negatif, EMA20<EMA50"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": null
+    },
+    {
       "ticker": "FROTO.IST",
       "exchange": "BIST",
       "group": "BIST",
       "company_name": "Ford Otosan",
+      "signal_direction": "SELL",
+      "signal_type": "SELL",
+      "confidence_score": 65,
+      "entry_price": null,
+      "stop_loss": null,
+      "target_price": null,
+      "risk_reward": null,
+      "rsi": null,
+      "atr_pct": null,
+      "notes": [
+        "[BIST] Sat: MACD negatif, EMA20<EMA50"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": null
+    },
+    {
+      "ticker": "OTKAR.IST",
+      "exchange": "BIST",
+      "group": "BIST",
+      "company_name": "Otokar",
       "signal_direction": "SELL",
       "signal_type": "SELL",
       "confidence_score": 65,
