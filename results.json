@@ -1,35 +1,35 @@
 {
-  "last_updated": "25 December 2026, 06:18",
-  "last_updated_iso": "2026-12-25T06:18:33.164630",
+  "last_updated": "26 December 2026, 06:18",
+  "last_updated_iso": "2026-12-26T06:18:44.926126",
   "run_type": "scheduled",
   "cycle_info": {
     "current_index": 396,
     "total_tickers": 396,
     "cycle_progress_pct": 100.0,
     "days_per_full_cycle": 1,
-    "last_run_date": "2026-12-25"
+    "last_run_date": "2026-12-26"
   },
   "summary": {
     "analyzed": 396,
-    "buy": 4,
-    "sell": 36,
-    "oversold": 0
+    "buy": 6,
+    "sell": 37,
+    "oversold": 1
   },
   "buy": [
     {
-      "ticker": "BRK.B",
-      "exchange": "NYSE",
+      "ticker": "SHEL.LON",
+      "exchange": "LSE",
       "group": "VALUE",
-      "company_name": "Berkshire Hathaway",
+      "company_name": "Shell",
       "signal_direction": "BUY",
       "signal_type": "SWING",
       "confidence_score": 75,
-      "entry_price": 587.84,
-      "stop_loss": 572.0514,
-      "target_price": 619.4172,
+      "entry_price": 3836.0,
+      "stop_loss": 3681.6786,
+      "target_price": 4144.6429,
       "risk_reward": 2.0,
-      "rsi": 54.54546310950336,
-      "atr_pct": 1.3429319386871175,
+      "rsi": 55.08749189889825,
+      "atr_pct": 2.0114889021301954,
       "notes": [
         "OBV yükseliş"
       ],
@@ -41,7 +41,32 @@
         "Haber nötr": 10
       },
       "veto_reasons": [],
-      "price_change_pct": 0.41
+      "price_change_pct": 0.38
+    },
+    {
+      "ticker": "OCDO.LON",
+      "exchange": "LSE",
+      "group": "VALUE",
+      "company_name": "Ocado",
+      "signal_direction": "BUY",
+      "signal_type": "SWING",
+      "confidence_score": 75,
+      "entry_price": 300.2,
+      "stop_loss": 276.606,
+      "target_price": 357.448,
+      "risk_reward": 2.43,
+      "rsi": 46.2365767820373,
+      "atr_pct": 4.767486968018759,
+      "notes": [],
+      "score_breakdown": {
+        "RSI optimal bant": 20,
+        "MACD pozitif": 20,
+        "EMA20>EMA50": 15,
+        "EMA50>EMA200": 10,
+        "Haber nötr": 10
+      },
+      "veto_reasons": [],
+      "price_change_pct": 0.6
     },
     {
       "ticker": "CNP",
@@ -71,46 +96,19 @@
       "price_change_pct": 1.04
     },
     {
-      "ticker": "FTAI",
-      "exchange": "NASDAQ",
-      "group": "GROWTH",
-      "company_name": "",
+      "ticker": "TRIG.LON",
+      "exchange": "LSE",
+      "group": "DEFENSIVE",
+      "company_name": "The Renewables Infrastructure",
       "signal_direction": "BUY",
       "signal_type": "SWING",
-      "confidence_score": 65,
-      "entry_price": 200.11,
-      "stop_loss": 181.3019,
-      "target_price": 237.7263,
-      "risk_reward": 2.0,
-      "rsi": 63.314281329721084,
-      "atr_pct": 4.699450374448005,
-      "notes": [
-        "OBV yükseliş",
-        "52H yüksüğünden %38 aşağıda"
-      ],
-      "score_breakdown": {
-        "RSI optimal bant": 20,
-        "MACD pozitif": 20,
-        "EMA20>EMA50": 15,
-        "Haber nötr": 10
-      },
-      "veto_reasons": [],
-      "price_change_pct": 0.25
-    },
-    {
-      "ticker": "SPGI",
-      "exchange": "NYSE",
-      "group": "VALUE",
-      "company_name": "S&P Global",
-      "signal_direction": "BUY",
-      "signal_type": "SWING",
-      "confidence_score": 65,
-      "entry_price": 470.15,
-      "stop_loss": 450.5043,
-      "target_price": 509.4414,
-      "risk_reward": 2.0,
-      "rsi": 50.624284593718514,
-      "atr_pct": 2.089302202661554,
+      "confidence_score": 75,
+      "entry_price": 81.1,
+      "stop_loss": 76.626,
+      "target_price": 92.146,
+      "risk_reward": 2.47,
+      "rsi": 48.89930864167673,
+      "atr_pct": 3.4050551533201245,
       "notes": [
         "OBV yükseliş"
       ],
@@ -118,10 +116,63 @@
         "RSI optimal bant": 20,
         "MACD pozitif": 20,
         "EMA20>EMA50": 15,
-        "EMA50>EMA200": 10
+        "EMA50>EMA200": 10,
+        "Haber nötr": 10
       },
       "veto_reasons": [],
-      "price_change_pct": 0.3
+      "price_change_pct": -0.49
+    },
+    {
+      "ticker": "UKW.LON",
+      "exchange": "LSE",
+      "group": "DEFENSIVE",
+      "company_name": "Greencoat UK Wind",
+      "signal_direction": "BUY",
+      "signal_type": "SWING",
+      "confidence_score": 75,
+      "entry_price": 118.6,
+      "stop_loss": 113.4303,
+      "target_price": 128.9394,
+      "risk_reward": 2.0,
+      "rsi": 49.190066540951875,
+      "atr_pct": 2.179475985570611,
+      "notes": [
+        "OBV yükseliş"
+      ],
+      "score_breakdown": {
+        "RSI optimal bant": 20,
+        "MACD pozitif": 20,
+        "EMA20>EMA50": 15,
+        "EMA50>EMA200": 10,
+        "Haber nötr": 10
+      },
+      "veto_reasons": [],
+      "price_change_pct": -0.5
+    },
+    {
+      "ticker": "ORIT.LON",
+      "exchange": "LSE",
+      "group": "DEFENSIVE",
+      "company_name": "Octopus Renewables",
+      "signal_direction": "BUY",
+      "signal_type": "SWING",
+      "confidence_score": 75,
+      "entry_price": 61.3,
+      "stop_loss": 58.608,
+      "target_price": 73.6914,
+      "risk_reward": 4.6,
+      "rsi": 50.0,
+      "atr_pct": 5.05360138674693,
+      "notes": [],
+      "score_breakdown": {
+        "RSI optimal bant": 20,
+        "MACD pozitif": 20,
+        "EMA20>EMA50": 15,
+        "EMA50>EMA200": 10,
+        "Haber nötr": 10
+      },
+      "veto_reasons": [],
+      "price_change_pct": -0.33
     }
   ],
   "sell": [
@@ -166,48 +217,6 @@
       "score_breakdown": {},
       "veto_reasons": [],
       "price_change_pct": 0.69
-    },
-    {
-      "ticker": "PRU.LON",
-      "exchange": "LSE",
-      "group": "DEFENSIVE",
-      "company_name": "Prudential",
-      "signal_direction": "SELL",
-      "signal_type": "SELL",
-      "confidence_score": 65,
-      "entry_price": null,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward": null,
-      "rsi": null,
-      "atr_pct": null,
-      "notes": [
-        "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": null
-    },
-    {
-      "ticker": "DOCS.LON",
-      "exchange": "LSE",
-      "group": "DEFENSIVE",
-      "company_name": "",
-      "signal_direction": "SELL",
-      "signal_type": "SELL",
-      "confidence_score": 65,
-      "entry_price": null,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward": null,
-      "rsi": null,
-      "atr_pct": null,
-      "notes": [
-        "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": null
     },
     {
       "ticker": "VAKBN.IST",
@@ -315,6 +324,27 @@
       "price_change_pct": null
     },
     {
+      "ticker": "CCOLA.IST",
+      "exchange": "BIST",
+      "group": "BIST",
+      "company_name": "Coca-Cola İçecek",
+      "signal_direction": "SELL",
+      "signal_type": "SELL",
+      "confidence_score": 65,
+      "entry_price": null,
+      "stop_loss": null,
+      "target_price": null,
+      "risk_reward": null,
+      "rsi": null,
+      "atr_pct": null,
+      "notes": [
+        "[BIST] Sat: MACD negatif, EMA20<EMA50"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": null
+    },
+    {
       "ticker": "SNGYO.IST",
       "exchange": "BIST",
       "group": "BIST",
@@ -334,7 +364,50 @@
       "score_breakdown": {},
       "veto_reasons": [],
       "price_change_pct": null
+    },
+    {
+      "ticker": "DOGUB.IST",
+      "exchange": "BIST",
+      "group": "BIST",
+      "company_name": "Doğuş Holding",
+      "signal_direction": "SELL",
+      "signal_type": "SELL",
+      "confidence_score": 65,
+      "entry_price": null,
+      "stop_loss": null,
+      "target_price": null,
+      "risk_reward": null,
+      "rsi": null,
+      "atr_pct": null,
+      "notes": [
+        "[BIST] Sat: MACD negatif, EMA20<EMA50"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": null
     }
   ],
-  "oversold": []
+  "oversold": [
+    {
+      "ticker": "RKT.LON",
+      "exchange": "LSE",
+      "group": "VALUE",
+      "company_name": "Reckitt",
+      "signal_direction": "OVERSOLD",
+      "signal_type": "OVERSOLD",
+      "confidence_score": 70,
+      "entry_price": 5106.0,
+      "stop_loss": 4988.1429,
+      "target_price": 5361.3,
+      "risk_reward": 1.5,
+      "rsi": 18.685831622176593,
+      "atr_pct": 2.3082088299479606,
+      "notes": [
+        "RSI: 18.7 — Bollinger alt bandına yakın (VALUE)"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": 0.12
+    }
+  ]
 }
