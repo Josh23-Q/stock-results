@@ -1,37 +1,63 @@
 {
-  "last_updated": "31 December 2026, 06:19",
-  "last_updated_iso": "2026-12-31T06:19:16.405122",
+  "last_updated": "01 January 2027, 06:18",
+  "last_updated_iso": "2027-01-01T06:18:48.847344",
   "run_type": "scheduled",
   "cycle_info": {
     "current_index": 396,
     "total_tickers": 396,
     "cycle_progress_pct": 100.0,
     "days_per_full_cycle": 1,
-    "last_run_date": "2026-12-31"
+    "last_run_date": "2027-01-01"
   },
   "summary": {
     "analyzed": 396,
     "buy": 6,
-    "sell": 17,
-    "oversold": 1
+    "sell": 13,
+    "oversold": 2
   },
   "buy": [
     {
-      "ticker": "PWR",
+      "ticker": "XOM",
       "exchange": "NYSE",
-      "group": "GROWTH",
-      "company_name": "",
+      "group": "VALUE",
+      "company_name": "ExxonMobil",
+      "signal_direction": "BUY",
+      "signal_type": "POSITION",
+      "confidence_score": 75,
+      "entry_price": 163.73,
+      "stop_loss": 157.6286,
+      "target_price": 188.1357,
+      "risk_reward": 4.0,
+      "rsi": 54.0548643449999,
+      "atr_pct": 1.863260205702557,
+      "notes": [
+        "OBV yükseliş"
+      ],
+      "score_breakdown": {
+        "RSI optimal bant": 20,
+        "MACD pozitif": 20,
+        "Hacim >1.5x": 15,
+        "EMA50>EMA200": 10,
+        "Haber nötr": 10
+      },
+      "veto_reasons": [],
+      "price_change_pct": 1.19
+    },
+    {
+      "ticker": "SPGI",
+      "exchange": "NYSE",
+      "group": "VALUE",
+      "company_name": "S&P Global",
       "signal_direction": "BUY",
       "signal_type": "SWING",
       "confidence_score": 75,
-      "entry_price": 669.24,
-      "stop_loss": 627.3714,
-      "target_price": 752.9771,
+      "entry_price": 466.76,
+      "stop_loss": 450.8057,
+      "target_price": 498.6686,
       "risk_reward": 2.0,
-      "rsi": 59.17189418716749,
-      "atr_pct": 3.12806678642969,
+      "rsi": 55.39192340581284,
+      "atr_pct": 1.7090453310605898,
       "notes": [
-        "Güçlü büyüme trendi (EMA20>50>200)",
         "OBV yükseliş"
       ],
       "score_breakdown": {
@@ -42,24 +68,23 @@
         "Haber nötr": 10
       },
       "veto_reasons": [],
-      "price_change_pct": 0.0
+      "price_change_pct": -0.63
     },
     {
-      "ticker": "ACN",
+      "ticker": "MMM",
       "exchange": "NYSE",
       "group": "VALUE",
-      "company_name": "Accenture",
+      "company_name": "3M",
       "signal_direction": "BUY",
       "signal_type": "SWING",
       "confidence_score": 75,
-      "entry_price": 231.25,
-      "stop_loss": 214.7986,
-      "target_price": 264.1528,
+      "entry_price": 185.69,
+      "stop_loss": 178.5129,
+      "target_price": 200.0443,
       "risk_reward": 2.0,
-      "rsi": 38.4444017048382,
-      "atr_pct": 3.5570648075530884,
+      "rsi": 52.1258152224077,
+      "atr_pct": 1.9325623585002454,
       "notes": [
-        "Insider net alış",
         "OBV yükseliş"
       ],
       "score_breakdown": {
@@ -70,22 +95,22 @@
         "Haber nötr": 10
       },
       "veto_reasons": [],
-      "price_change_pct": 0.23
+      "price_change_pct": -1.46
     },
     {
-      "ticker": "IBM",
+      "ticker": "KHC",
       "exchange": "NYSE",
       "group": "VALUE",
-      "company_name": "IBM",
+      "company_name": "Kraft Heinz",
       "signal_direction": "BUY",
       "signal_type": "SWING",
       "confidence_score": 75,
-      "entry_price": 285.59,
-      "stop_loss": 270.4229,
-      "target_price": 315.9243,
+      "entry_price": 24.07,
+      "stop_loss": 22.9136,
+      "target_price": 26.3829,
       "risk_reward": 2.0,
-      "rsi": 52.169198545747264,
-      "atr_pct": 2.655403944565668,
+      "rsi": 37.73086965011485,
+      "atr_pct": 2.4022189769837157,
       "notes": [
         "OBV yükseliş"
       ],
@@ -100,60 +125,6 @@
       "price_change_pct": 0.38
     },
     {
-      "ticker": "PH",
-      "exchange": "NYSE",
-      "group": "VALUE",
-      "company_name": "Parker Hannifin",
-      "signal_direction": "BUY",
-      "signal_type": "SWING",
-      "confidence_score": 75,
-      "entry_price": 950.96,
-      "stop_loss": 914.0172,
-      "target_price": 1024.8457,
-      "risk_reward": 2.0,
-      "rsi": 44.75200688134862,
-      "atr_pct": 1.9423982880904016,
-      "notes": [
-        "OBV yükseliş"
-      ],
-      "score_breakdown": {
-        "RSI optimal bant": 20,
-        "MACD pozitif": 20,
-        "EMA20>EMA50": 15,
-        "EMA50>EMA200": 10,
-        "Haber nötr": 10
-      },
-      "veto_reasons": [],
-      "price_change_pct": -0.84
-    },
-    {
-      "ticker": "KHC",
-      "exchange": "NYSE",
-      "group": "VALUE",
-      "company_name": "Kraft Heinz",
-      "signal_direction": "BUY",
-      "signal_type": "SWING",
-      "confidence_score": 75,
-      "entry_price": 23.98,
-      "stop_loss": 22.7386,
-      "target_price": 26.4629,
-      "risk_reward": 2.0,
-      "rsi": 42.014749844530066,
-      "atr_pct": 2.5884662196460733,
-      "notes": [
-        "OBV yükseliş"
-      ],
-      "score_breakdown": {
-        "RSI optimal bant": 20,
-        "MACD pozitif": 20,
-        "EMA20>EMA50": 15,
-        "EMA50>EMA200": 10,
-        "Haber nötr": 10
-      },
-      "veto_reasons": [],
-      "price_change_pct": -2.68
-    },
-    {
       "ticker": "D",
       "exchange": "NYSE",
       "group": "DEFENSIVE",
@@ -161,12 +132,12 @@
       "signal_direction": "BUY",
       "signal_type": "SWING",
       "confidence_score": 75,
-      "entry_price": 66.26,
-      "stop_loss": 64.1743,
-      "target_price": 70.4314,
+      "entry_price": 65.65,
+      "stop_loss": 63.6943,
+      "target_price": 69.5614,
       "risk_reward": 2.0,
-      "rsi": 44.881085567581295,
-      "atr_pct": 1.5738866174499293,
+      "rsi": 49.885076723673755,
+      "atr_pct": 1.489501244468689,
       "notes": [
         "OBV yükseliş"
       ],
@@ -178,36 +149,65 @@
         "Haber nötr": 10
       },
       "veto_reasons": [],
-      "price_change_pct": -1.21
+      "price_change_pct": -0.92
+    },
+    {
+      "ticker": "AEP",
+      "exchange": "NYSE",
+      "group": "DEFENSIVE",
+      "company_name": "American Electric Power",
+      "signal_direction": "BUY",
+      "signal_type": "POSITION",
+      "confidence_score": 70,
+      "entry_price": 123.77,
+      "stop_loss": 119.9314,
+      "target_price": 139.1243,
+      "risk_reward": 4.0,
+      "rsi": 49.02215506857,
+      "atr_pct": 1.550687975666529,
+      "notes": [
+        "Insider net alış",
+        "Savunma hissesi destek bölgesinde",
+        "OBV yükseliş"
+      ],
+      "score_breakdown": {
+        "RSI optimal bant": 20,
+        "MACD pozitif": 20,
+        "EMA50>EMA200": 10,
+        "Desteğe yakın": 10,
+        "Haber nötr": 10
+      },
+      "veto_reasons": [],
+      "price_change_pct": -0.87
     }
   ],
   "sell": [
+    {
+      "ticker": "EXC",
+      "exchange": "NYSE",
+      "group": "DEFENSIVE",
+      "company_name": "Exelon",
+      "signal_direction": "SELL",
+      "signal_type": "SELL",
+      "confidence_score": 65,
+      "entry_price": 43.17,
+      "stop_loss": 43.8136,
+      "target_price": 41.8829,
+      "risk_reward": 2.0,
+      "rsi": 34.549860730955956,
+      "atr_pct": 1.4907837293908,
+      "notes": [
+        "[DEFENSIVE] Sat: MACD negatif, EMA20<EMA50"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": -1.01
+    },
     {
       "ticker": "OTKAR.IST",
       "exchange": "BIST",
       "group": "BIST",
       "company_name": "Otokar",
-      "signal_direction": "SELL",
-      "signal_type": "SELL",
-      "confidence_score": 65,
-      "entry_price": null,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward": null,
-      "rsi": null,
-      "atr_pct": null,
-      "notes": [
-        "[BIST] Sat: MACD negatif, EMA20<EMA50"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": null
-    },
-    {
-      "ticker": "AEFES.IST",
-      "exchange": "BIST",
-      "group": "BIST",
-      "company_name": "Anadolu Efes",
       "signal_direction": "SELL",
       "signal_type": "SELL",
       "confidence_score": 65,
@@ -288,48 +288,6 @@
       "price_change_pct": null
     },
     {
-      "ticker": "BFREN.IST",
-      "exchange": "BIST",
-      "group": "BIST",
-      "company_name": "Bosch Fren",
-      "signal_direction": "SELL",
-      "signal_type": "SELL",
-      "confidence_score": 65,
-      "entry_price": null,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward": null,
-      "rsi": null,
-      "atr_pct": null,
-      "notes": [
-        "[BIST] Sat: MACD negatif, EMA20<EMA50"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": null
-    },
-    {
-      "ticker": "BUCIM.IST",
-      "exchange": "BIST",
-      "group": "BIST",
-      "company_name": "Bursa Çimento",
-      "signal_direction": "SELL",
-      "signal_type": "SELL",
-      "confidence_score": 65,
-      "entry_price": null,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward": null,
-      "rsi": null,
-      "atr_pct": null,
-      "notes": [
-        "[BIST] Sat: MACD negatif, EMA20<EMA50"
-      ],
-      "score_breakdown": {},
-      "veto_reasons": [],
-      "price_change_pct": null
-    },
-    {
       "ticker": "CEMTS.IST",
       "exchange": "BIST",
       "group": "BIST",
@@ -372,10 +330,52 @@
       "price_change_pct": null
     },
     {
-      "ticker": "DOAS.IST",
+      "ticker": "EMKEL.IST",
       "exchange": "BIST",
       "group": "BIST",
-      "company_name": "Doğuş Otomotiv",
+      "company_name": "Emkel",
+      "signal_direction": "SELL",
+      "signal_type": "SELL",
+      "confidence_score": 65,
+      "entry_price": null,
+      "stop_loss": null,
+      "target_price": null,
+      "risk_reward": null,
+      "rsi": null,
+      "atr_pct": null,
+      "notes": [
+        "[BIST] Sat: MACD negatif, EMA20<EMA50"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": null
+    },
+    {
+      "ticker": "EMNIS.IST",
+      "exchange": "BIST",
+      "group": "BIST",
+      "company_name": "Emniş Ambalaj",
+      "signal_direction": "SELL",
+      "signal_type": "SELL",
+      "confidence_score": 65,
+      "entry_price": null,
+      "stop_loss": null,
+      "target_price": null,
+      "risk_reward": null,
+      "rsi": null,
+      "atr_pct": null,
+      "notes": [
+        "[BIST] Sat: MACD negatif, EMA20<EMA50"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": null
+    },
+    {
+      "ticker": "HDFGS.IST",
+      "exchange": "BIST",
+      "group": "BIST",
+      "company_name": "Hedef Girişim",
       "signal_direction": "SELL",
       "signal_type": "SELL",
       "confidence_score": 65,
@@ -395,25 +395,46 @@
   ],
   "oversold": [
     {
-      "ticker": "VRTX",
-      "exchange": "NASDAQ",
-      "group": "GROWTH",
-      "company_name": "Vertex Pharma",
+      "ticker": "HD",
+      "exchange": "NYSE",
+      "group": "VALUE",
+      "company_name": "Home Depot",
       "signal_direction": "OVERSOLD",
       "signal_type": "OVERSOLD",
       "confidence_score": 70,
-      "entry_price": 513.85,
-      "stop_loss": 502.5443,
-      "target_price": 539.5425,
+      "entry_price": 319.86,
+      "stop_loss": 314.2278,
+      "target_price": 335.853,
       "risk_reward": 1.5,
-      "rsi": 33.446812427668206,
-      "atr_pct": 2.200197901236918,
+      "rsi": 21.280934310616686,
+      "atr_pct": 1.7608152163572108,
       "notes": [
-        "RSI: 33.4 — Bollinger alt bandına yakın (GROWTH)"
+        "RSI: 21.3 — Bollinger alt bandına yakın (VALUE)"
       ],
       "score_breakdown": {},
       "veto_reasons": [],
-      "price_change_pct": -1.61
+      "price_change_pct": -1.43
+    },
+    {
+      "ticker": "RCL",
+      "exchange": "NYSE",
+      "group": "GROWTH",
+      "company_name": "",
+      "signal_direction": "OVERSOLD",
+      "signal_type": "OVERSOLD",
+      "confidence_score": 70,
+      "entry_price": 297.06,
+      "stop_loss": 286.546,
+      "target_price": 311.913,
+      "risk_reward": 1.5,
+      "rsi": 34.194303439616476,
+      "atr_pct": 3.539355175559728,
+      "notes": [
+        "RSI: 34.2 — Bollinger alt bandına yakın (GROWTH)"
+      ],
+      "score_breakdown": {},
+      "veto_reasons": [],
+      "price_change_pct": -3.2
     }
   ]
 }
